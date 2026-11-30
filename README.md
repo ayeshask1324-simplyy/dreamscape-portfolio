@@ -46,7 +46,7 @@ To create a modern digital portfolio experience while exploring responsive web d
 
 **AYESHA**
 
-Web Developer | Founder of AYESHA WEB STUDIO
+Web Developer | Founder of AS WEB STUDIO
 
 ---
 
